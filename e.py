@@ -12,14 +12,32 @@ unit=int(input("Enter the unit consumed\n"))
 # Calculate the total bill based on the above conditions
 # Display the total electricity bill
 
-if unit<=100:
-    amount=unit*5
-    print(f"amount of electricity bill is {amount}")
-elif unit>100 and unit<=200:
-    amount=unit*7
-    print(f"amount of electricity bill is {amount}")
-else:
-    amount=unit*10
-    print(f"amount of electricity bill is {amount}")    
+# if unit<=100:
+#     amount=unit*5
+#     print(f"amount of electricity bill is {amount}")
+# elif unit>100 and unit<=200:
+#     amount=unit*7
+#     print(f"amount of electricity bill is {amount}")
+# else:
+#     amount=unit*10
+#     print(f"amount of electricity bill is {amount}")   
+
+day = 4
+match day:
+  case 1:
+    print("Monday")
+  case 2:
+    print("Tuesday")
+  case 3:
+    print("Wednesday")
+  case 4:
+    print("Thursday")
+  case 5:
+    print("Friday")
+  case 6:
+    print("Saturday")
+  case 7:
+    print("Sunday")
+
 
     
